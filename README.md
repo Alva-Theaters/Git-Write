@@ -1,4 +1,4 @@
-# Git-Write
+# GitWrite
 Use Git to Track Screenplay Changes
 
 Tracking changes on screenplays between collaborators SUCKS. But do you know where this doesn't suck? Git. We should be able to use Git to track changes on screenplays. 
