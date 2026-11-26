@@ -8,7 +8,7 @@ A parser program that you import into a python script. Simply define character f
 
 ```python
 
-from git-write import GitWrite
+from gitwrite import GitWrite
 
 script = Screenplay("My Movie")
 kevin = script.character("Kevin")
